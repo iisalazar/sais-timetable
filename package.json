@@ -17,8 +17,8 @@
     "zip-webpack-plugin": "^3.0.0"
   },
   "scripts": {
-    "start": "webpack --watch",
-    "build": "webpack -p --config webpack.prod.config.js",
+    "start": "node init && webpack --watch",
+    "build": "node init && webpack -p --config webpack.prod.config.js",
     "webext": "cd build && web-ext run --start-url sais.up.edu.ph -f=nightly"
   }
 }
